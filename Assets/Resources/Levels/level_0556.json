@@ -1,0 +1,192 @@
+﻿{
+    "difficulty":  "master",
+    "par_time":  41,
+    "obstacles":  [
+                      {
+                          "position":  {
+                                           "y":  749.4,
+                                           "x":  759.5
+                                       },
+                          "size":  {
+                                       "h":  161.8,
+                                       "w":  198.5
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_1",
+                          "type":  "static"
+                      },
+                      {
+                          "position":  {
+                                           "y":  477.7,
+                                           "x":  695.9
+                                       },
+                          "size":  {
+                                       "h":  235.9,
+                                       "w":  215.9
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_2",
+                          "type":  "static"
+                      },
+                      {
+                          "position":  {
+                                           "y":  1488.8,
+                                           "x":  677.9
+                                       },
+                          "size":  {
+                                       "h":  140.4,
+                                       "w":  126.4
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_3",
+                          "type":  "static"
+                      },
+                      {
+                          "position":  {
+                                           "y":  538.2,
+                                           "x":  755.9
+                                       },
+                          "size":  {
+                                       "h":  197.8,
+                                       "w":  149.4
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_4",
+                          "type":  "static"
+                      },
+                      {
+                          "position":  {
+                                           "y":  1070.1,
+                                           "x":  419.9
+                                       },
+                          "size":  {
+                                       "h":  216.7,
+                                       "w":  101.7
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_5",
+                          "type":  "static"
+                      },
+                      {
+                          "position":  {
+                                           "y":  781.4,
+                                           "x":  786.8
+                                       },
+                          "size":  {
+                                       "h":  173.4,
+                                       "w":  240.6
+                                   },
+                          "rotation":  0,
+                          "id":  "wall_6",
+                          "type":  "static"
+                      }
+                  ],
+    "canvas_size":  {
+                        "height":  1920,
+                        "width":  1080
+                    },
+    "arrows":  [
+                   {
+                       "id":  "blue_1",
+                       "direction":  "left",
+                       "color":  "blue",
+                       "size":  {
+                                    "h":  120,
+                                    "w":  80
+                                },
+                       "rotation":  270,
+                       "type":  "basic",
+                       "position":  {
+                                        "y":  1305,
+                                        "x":  735.1
+                                    }
+                   },
+                   {
+                       "id":  "yellow_2",
+                       "direction":  "down",
+                       "color":  "yellow",
+                       "size":  {
+                                    "h":  120,
+                                    "w":  80
+                                },
+                       "rotation":  180,
+                       "type":  "basic",
+                       "position":  {
+                                        "y":  1110.9,
+                                        "x":  503.9
+                                    }
+                   },
+                   {
+                       "id":  "orange_3",
+                       "direction":  "down",
+                       "color":  "orange",
+                       "size":  {
+                                    "h":  120,
+                                    "w":  80
+                                },
+                       "rotation":  180,
+                       "type":  "basic",
+                       "position":  {
+                                        "y":  984.4,
+                                        "x":  680
+                                    }
+                   },
+                   {
+                       "id":  "green_4",
+                       "direction":  "down",
+                       "color":  "green",
+                       "size":  {
+                                    "h":  120,
+                                    "w":  80
+                                },
+                       "rotation":  180,
+                       "type":  "basic",
+                       "position":  {
+                                        "y":  1228.3,
+                                        "x":  515.8
+                                    }
+                   }
+               ],
+    "par_moves":  4,
+    "hints":  [
+                  {
+                      "arrow_id":  "blue_1",
+                      "move":  "left"
+                  },
+                  {
+                      "arrow_id":  "yellow_2",
+                      "move":  "down"
+                  },
+                  {
+                      "arrow_id":  "orange_3",
+                      "move":  "down"
+                  },
+                  {
+                      "arrow_id":  "green_4",
+                      "move":  "down"
+                  }
+              ],
+    "solution":  [
+                     {
+                         "arrow_id":  "blue_1",
+                         "direction":  "left",
+                         "distance":  739.6
+                     },
+                     {
+                         "arrow_id":  "yellow_2",
+                         "direction":  "down",
+                         "distance":  760.8
+                     },
+                     {
+                         "arrow_id":  "orange_3",
+                         "direction":  "down",
+                         "distance":  549.3
+                     },
+                     {
+                         "arrow_id":  "green_4",
+                         "direction":  "down",
+                         "distance":  392.9
+                     }
+                 ],
+    "level_id":  556
+}
